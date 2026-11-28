@@ -2383,17 +2383,31 @@
       "skup": "glavni",
       "verzija": 4,
       "gotovo": true
+    },
+    "17980748304131364": {
+      "vrijeme": "2026-11-28T18:15:57.748749+00:00",
+      "mreza": "ig",
+      "javno": "poslano",
+      "skup": "glavni",
+      "verzija": 1,
+      "gotovo": true
+    },
+    "1864164379043757_1139473748838297": {
+      "vrijeme": "2026-11-28T18:40:14.443088+00:00",
+      "mreza": "fb",
+      "javno": "poslano",
+      "skup": "glavni",
+      "verzija": 2,
+      "gotovo": true
     }
   },
   "rotacija": {
     "glavni": {
       "red_verzija": [
-        0,
-        1,
         2,
         4
       ],
-      "zadnja_verzija": 3
+      "zadnja_verzija": 1
     }
   }
 }
