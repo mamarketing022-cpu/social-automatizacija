@@ -302,7 +302,10 @@ def sljedeci_dogadjaj(putanje, sad, granica):
     """Najbliže vrijeme (do granice) kad je neka objava na redu za objavu ili provjeru."""
     vremena = []
     for p in putanje:
-        o = json.loads(p.read_text(encoding="utf-8"))
+        try:
+            o = json.loads(p.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            continue
         if o.get("status") == "odobreno":
             vremena.append(zakazano_vrijeme(o))
         elif o.get("status") == "objavljeno" and not o.get("provjereno") and o.get("objavljeno_u"):
@@ -327,9 +330,13 @@ def main():
     putanje = sorted(BIZNISI.glob("*/red/*/objava.json"))
     def krug(sad):
         for putanja in putanje:
-            obradi(putanja, sad, args.proba)
-            if not args.proba:
-                provjeri(putanja, sad)
+            try:
+                obradi(putanja, sad, args.proba)
+                if not args.proba:
+                    provjeri(putanja, sad)
+            except json.JSONDecodeError as e:
+                # Jedan pokvaren objava.json ne smije zaustaviti objave ostalih biznisa.
+                print(f"  NEISPRAVAN JSON, preskačem: {putanja.relative_to(KORIJEN)} ({e})")
 
     krug(sad)
     if args.cekaj and not args.proba:
