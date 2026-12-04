@@ -1,6 +1,6 @@
 # Rezultati objava – black-prince
 
-Ažurirano: 27.11.2026. 18:52. Instagram; bodovi = lajkovi + 3×komentari.
+Ažurirano: 04.12.2026. 12:47. Instagram; bodovi = lajkovi + 3×komentari.
 Prosjek svih objava: **13.8** bodova (10 objava).
 
 ## Po tipu objave

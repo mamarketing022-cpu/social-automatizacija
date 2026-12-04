@@ -19,3 +19,7 @@ sunset-dark-deep-house-562926.mp3
 bp_original_beat_124bpm.wav
   Originalni beat napravljen u kodu (D:/tools/bp-work/beat.py), bez tuđih semplova – nema autorskih prava trećih strana.
   Korišteno: red/2026-12-02_reels
+
+bp_original_beat_132bpm.wav
+  Originalni beat napravljen u kodu (D:/tools/bp-work/beat.py, 132 BPM), bez tuđih semplova.
+  Korišteno: red/2026-12-09_reels
