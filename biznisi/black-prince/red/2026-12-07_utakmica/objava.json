@@ -1,14 +1,14 @@
 {
   "datum": "2026-12-07",
   "vrijeme": "16:00",
-  "tip": "post",
+  "tip": "story",
   "mreze": [
     "ig"
   ],
   "mediji": [
-    "vizual.jpg"
+    "story.jpg"
   ],
   "tekst_ig": "⚽👑 SUTRA LIGA PRVAKA U BLACK PRINCE!\n\nUtorak, 8.12.\n🔥 Barcelona – Man. City 21:00\n🔥 Aston Villa – PSG 21:00\n🔥 Man. United – RB Leipzig 21:00\n🔥 Bayern – Slavia Prag 21:00\n\nOstale: Viking – Feyenoord i Villarreal – Sabah (18:45), AEK – Galatasaray, Roma – Sporting, Napoli – Club Brugge (21:00).\n\nVeliki ekran, nargila i ekipa. 📩 Rezervacije u DM\n\n#blackprincelounge #tuzla #ligaprvaka #championsleague #nargilatuzla",
-  "status": "odobreno",
-  "napomena": "Najava 6. kola Lige prvaka (utorak 8.12.), objava dan prije po pravilu utakmica; zamjenjuje redovni ponedjeljak. Raspored provjeren na UEFA (stranica ažurirana 29.11.2026), vremena CET = Sarajevo. Grbovi s Wikipedije, nova AI pozadina stadiona (zima, snijeg). | 04.12. redizajn u Champions League stilu (tamnoplavo, zvijezde, srebrni naslov), velika blijeda zvijezda (starball) Lige prvaka u pozadini, naš logo gore u sredini (korisnik 04.12.)."
+  "status": "ceka_story",
+  "napomena": "Najava 6. kola Lige prvaka (utorak 8.12.), objava dan prije po pravilu utakmica; zamjenjuje redovni ponedjeljak. Raspored provjeren na UEFA (stranica ažurirana 29.11.2026), vremena CET = Sarajevo. Grbovi s Wikipedije, nova AI pozadina stadiona (zima, snijeg). | 04.12. redizajn u Champions League stilu (tamnoplavo, zvijezde, srebrni naslov), velika blijeda zvijezda (starball) Lige prvaka u pozadini, naš logo gore u sredini (korisnik 04.12.). | 04.12. korisnik: najave utakmica SAMO na Instagram Story, ne na profil. Odobreno od korisnika; status ceka_story dok alat ne podrži Story (media_type STORIES), da se ne objavi kao post. Story 1080x1920."
 }

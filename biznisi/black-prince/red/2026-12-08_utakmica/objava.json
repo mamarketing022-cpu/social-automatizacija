@@ -1,14 +1,14 @@
 {
   "datum": "2026-12-08",
   "vrijeme": "16:00",
-  "tip": "post",
+  "tip": "story",
   "mreze": [
     "ig"
   ],
   "mediji": [
-    "vizual.jpg"
+    "story.jpg"
   ],
   "tekst_ig": "⚽👑 SUTRA NOVA VEČER LIGE PRVAKA!\n\nSrijeda, 9.12.\n🔥 Arsenal – Real Madrid 21:00\n🔥 Dortmund – Inter 21:00\n🔥 Liverpool – Porto 21:00\n🔥 PSV – Atlético 21:00\n\nOstale: Betis – Como i Slovan – Šahtar (18:45), LASK – Fenerbahçe, Lens – Bodø/Glimt, Stuttgart – Lille (21:00).\n\nRezerviši svoj sto na vrijeme. 📩 Rezervacije u DM\n\n#blackprincelounge #tuzla #ligaprvaka #championsleague #nargilatuzla",
-  "status": "odobreno",
-  "napomena": "Najava 6. kola Lige prvaka (srijeda 9.12.), dodatni dan (utorak) po pravilu utakmica. Raspored provjeren na UEFA, vremena CET. Grbovi s Wikipedije, druga AI pozadina stadiona. | 04.12. redizajn u Champions League stilu (tamnoplavo, zvijezde, srebrni naslov), velika blijeda zvijezda (starball) Lige prvaka u pozadini, naš logo gore u sredini (korisnik 04.12.)."
+  "status": "ceka_story",
+  "napomena": "Najava 6. kola Lige prvaka (srijeda 9.12.), dodatni dan (utorak) po pravilu utakmica. Raspored provjeren na UEFA, vremena CET. Grbovi s Wikipedije, druga AI pozadina stadiona. | 04.12. redizajn u Champions League stilu (tamnoplavo, zvijezde, srebrni naslov), velika blijeda zvijezda (starball) Lige prvaka u pozadini, naš logo gore u sredini (korisnik 04.12.). | 04.12. korisnik: najave utakmica SAMO na Instagram Story, ne na profil. Odobreno od korisnika; status ceka_story dok alat ne podrži Story (media_type STORIES), da se ne objavi kao post. Story 1080x1920."
 }
