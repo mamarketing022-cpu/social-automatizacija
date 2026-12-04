@@ -50,3 +50,8 @@ Polazno stanje: IG 27 pratilaca, FB 257, po objavi 0–2 lajka i bez komentara.
 - Svaka objava pokazuje ideju, a ne samo tekst na tamnoj pozadini: makete pretrage, profila i telefona, crvena olovka, prije/poslije.
 - Reels: priča s obratom, rezovi na ritam muzike, zvučni efekti na radnjama (HyperFrames, ne Pillow).
 - Primjeri u makedama su generički (vas.biznis, frizer tuzla), bez stvarnih biznisa i bez lažnih rezultata.
+
+## Šta radi kod nas
+- **Reels s pokretom od prvog kadra, ~13 s, vlastita muzika, tema Google mapa** (02.12.2026., 3D mapa „Google ga pošalje ovdje“):
+  doseg 150 naspram ~20 za reelse s tekstom na crnom (7×), gledanje 4,5 s. Tema Google mape je i u junu bila najbolja (163 i 189).
+- Karuseli s tekstom i maketama (16.11., 23.11., 30.11.): doseg 6–14, ne ponavljati kao glavni format.

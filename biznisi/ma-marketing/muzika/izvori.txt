@@ -14,3 +14,4 @@ Zvučni efekti u red/2026-11-11_reels: paket uz HyperFrames (media-use, bundled 
 Vlastita muzika (komponovana u kodu, Tone.js): muzika/vlastita/2026-12-02_mapa.wav + score.js
   Snimci instrumenata: nbrosowsky/tonejs-instruments (klavir, violončelo), FluidR3 GM (marimba); ritam sintetizovan.
   Korišteno: red/2026-12-02_reels_mapa
+  Korišteno: red/2026-12-09_reels (vlastita muzika, muzika/vlastita/2026-12-09_algoritam.wav)
