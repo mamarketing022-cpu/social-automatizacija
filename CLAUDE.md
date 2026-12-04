@@ -19,6 +19,8 @@ Svaki biznis ima svoj chat (sesiju) i svoj folder u `biznisi/`.
 3. Svaka objava ide u `biznisi/<biznis>/red/` kao folder `GGGG-MM-DD_tip/` sa:
    - medij (`.jpg`/`.png` ili `.mp4`, reels 9:16 1080x1920, post 4:5 1080x1350)
    - `objava.json` (tekst FB, tekst IG, hashtagovi, vrijeme, status)
+   - Instagram Story: `"tip": "story"`, medij 1080x1920 (slika ili video), ide samo na IG i bez teksta.
+     Status kao i inače (`nacrt` → `odobreno`).
 4. Korisnik pregleda svaku objavu prije objavljivanja (status ide `nacrt` → `odobreno` → `objavljeno`).
    - Nova objava uvijek ima status `nacrt`; poslati korisniku pregled (medij + tekst).
    - Tek kad korisnik odobri ("odobreno", "može", "ok"), status postaje `odobreno`.

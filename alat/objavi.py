@@ -147,8 +147,22 @@ def ig_kontejner(baza, ig, token, folder, ime, dodatno):
     return kontejner
 
 
+def objavi_ig_story(baza, ig, token, objava, folder):
+    """Instagram Story (tip "story"): svaki medij je jedna priča, bez teksta (Story nema caption)."""
+    idevi = []
+    for ime in objava["mediji"]:
+        podaci = {"media_type": "STORIES"}
+        podaci["video_url" if je_video(ime) else "image_url"] = javni_url(folder, ime)
+        kontejner = api(baza, f"{ig}/media", token, podaci)["id"]
+        cekaj_ig_kontejner(baza, kontejner, token)
+        idevi.append(api(baza, f"{ig}/media_publish", token, {"creation_id": kontejner}).get("id"))
+    return ",".join(str(i) for i in idevi)
+
+
 def objavi_ig(nalog, token, objava, folder):
     baza, ig = nalog.get("ig_api", nalog["api"]), nalog["ig_id"]
+    if objava.get("tip") == "story":
+        return objavi_ig_story(baza, ig, token, objava, folder)
     tekst = objava.get("tekst_ig") or objava.get("tekst_fb", "")
     mediji = objava["mediji"]
     # Bez lokacije objava ide kao i prije. Djeca karusela je ne primaju, samo sam karusel.
@@ -190,6 +204,10 @@ def token_za(nalog, mreza):
 def objavi(biznis, folder, objava, proba):
     nalog = NALOZI[biznis]
     mreze = [m for m in objava.get("mreze", nalog["mreze"]) if m in nalog["mreze"]]
+    if objava.get("tip") == "story":
+        mreze = [m for m in mreze if m == "ig"]  # Story za sada samo na Instagramu
+        if not mreze:
+            raise RuntimeError("Story se objavljuje samo na Instagramu, a biznis nema IG.")
     if proba:
         print(f"  [proba] {biznis}: {folder.name} -> {', '.join(mreze)} ({', '.join(objava['mediji'])})")
         return
@@ -261,6 +279,11 @@ def provjeri(putanja, sad):
     """10 min nakon objave provjeri da je objava stvarno na profilu; ako nije, objavi ponovo (jednom)."""
     objava = json.loads(putanja.read_text(encoding="utf-8"))
     if objava.get("status") != "objavljeno" or objava.get("provjereno") or not objava.get("objavljeno_u"):
+        return
+    if objava.get("tip") == "story":
+        # Story nema caption po kojem bi se tražio i nestaje za 24 h; ponovna objava bi pravila duplikat.
+        objava["provjereno"] = sad.isoformat(timespec="minutes")
+        sacuvaj(putanja, objava)
         return
     proslo = sad - datetime.fromisoformat(objava["objavljeno_u"])
     if not PROVJERA_NAKON <= proslo <= PROVJERA_DO:
