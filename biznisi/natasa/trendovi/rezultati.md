@@ -1,6 +1,6 @@
 # Rezultati objava – natasa
 
-Ažurirano: 27.11.2026. 18:52. Instagram; bodovi = lajkovi + 3×komentari.
+Ažurirano: 04.12.2026. 12:49. Instagram; bodovi = lajkovi + 3×komentari.
 Prosjek svih objava: **23.0** bodova (11 objava).
 
 ## Po tipu objave
