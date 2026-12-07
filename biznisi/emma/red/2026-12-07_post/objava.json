@@ -12,6 +12,10 @@
   ],
   "tekst_fb": "Rođene u decembru? Ovo je za vas. 💙\n\nNijanse plave za zimske rođendane:\n1️⃣ Srebrna narukvica s pozlatom, tirkizna djetelina – 26 KM\n2️⃣ Srebrna narukvica sa plavim kamenovima – 84 KM\n3️⃣ Srebrni lančić Plava djetelina\n4️⃣ Srebrni lančić sa plavim kamenom\n(cijene lančića – pitajte nas u poruci)\n\nKo kod vas slavi u decembru? Označite slavljenicu u komentaru. 👇\n\n✨ Certifikat uz svaki komad\n📍 Prekinute mladosti 8, Tuzla\n📦 Dostava u cijeloj BiH, plaćanje pouzećem\n💌 Narudžbe u poruke ili na WhatsApp\n🌐 emazlatoisrebro.com",
   "tekst_ig": "Rođene u decembru? Ovo je za vas. 💙\nNijanse plave za zimske rođendane, listajte 👉\n\nNarukvice od 26 KM · lančići: cijena u DM\n\nOznačite slavljenicu u komentaru 🎂\n\n📍 Prekinute mladosti 8, Tuzla\n📦 Dostava u cijeloj BiH · plaćanje pouzećem\n💌 Narudžbe u DM\n\n#tuzla #emmasjewelrytuzla #rodjendan #poklonzanju #nakitbih",
-  "status": "odobreno",
-  "trend": "Karusel 'rođene u mjesecu' (@kendrascott 'December birthdays', 9,8× iznad prosjeka) – naš plavi nakit sa sajta, naš tekst"
+  "status": "greska",
+  "trend": "Karusel 'rođene u mjesecu' (@kendrascott 'December birthdays', 9,8× iznad prosjeka) – naš plavi nakit sa sajta, naš tekst",
+  "rezultat": {
+    "fb": "444499102081156_122219210498578189"
+  },
+  "greska": "17841469779595740/media: {\"error\":{\"message\":\"Timeout\",\"type\":\"OAuthException\",\"code\":-2,\"error_subcode\":2207003,\"is_transient\":false,\"error_user_title\":\"Timeout\",\"error_user_msg\":\"It takes too long to download the media.\",\"fbtrace_id\":\"ARhFw7Bf_cxgXjO0NF8KyNb\"}}"
 }
