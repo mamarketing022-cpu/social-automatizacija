@@ -1,6 +1,6 @@
 # Rezultati objava – emma
 
-Ažurirano: 27.11.2026. 18:04. Instagram; bodovi = lajkovi + 3×komentari.
+Ažurirano: 10.12.2026. 12:41. Instagram; bodovi = lajkovi + 3×komentari.
 Prosjek svih objava: **5.7** bodova (12 objava).
 
 ## Po tipu objave

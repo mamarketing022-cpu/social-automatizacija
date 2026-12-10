@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="bs">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Manrope:wght@500;700;800&display=block" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0807; --wine:#3a0d17; --ink:#f6ecd9; --muted:#c9b79a; --accent:#d8b26c;
+    --gold:linear-gradient(100deg,#f8e6b6,#d1a85e 42%,#f3dca4 68%,#a9803f);
+    --title:'Playfair Display',serif; --body:'Manrope',sans-serif;
+  }
+  html,body{margin:0;background:#000}
+  [data-slide]{position:relative;overflow:hidden;box-sizing:border-box;width:1080px;height:1350px;
+    background:radial-gradient(110% 75% at 50% 30%,#2a0a12 0%,var(--bg) 70%);color:var(--ink);font-family:var(--body)}
+  .gold{background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .09em}
+  .logo{position:absolute;height:74px;z-index:3}
+  .sparks{position:absolute;inset:0;pointer-events:none;z-index:2;
+    background:
+      radial-gradient(2px 2px at 12% 18%,#f8e6b6 60%,transparent),radial-gradient(1.5px 1.5px at 85% 12%,#f8e6b6 60%,transparent),
+      radial-gradient(2px 2px at 92% 44%,#f3dca4 60%,transparent),radial-gradient(1.5px 1.5px at 7% 62%,#f3dca4 60%,transparent),
+      radial-gradient(2.5px 2.5px at 78% 86%,#f8e6b6 60%,transparent),radial-gradient(1.5px 1.5px at 22% 90%,#f8e6b6 60%,transparent);opacity:.8}
+
+  /* naslovni */
+  .hero img.ph{position:absolute;left:90px;top:330px;width:900px;height:1125px;object-fit:cover;
+    -webkit-mask-image:radial-gradient(60% 55% at 50% 45%,#000 55%,transparent 100%);mask-image:radial-gradient(60% 55% at 50% 45%,#000 55%,transparent 100%)}
+  .hero::after{content:"";position:absolute;inset:0;z-index:1;
+    background:linear-gradient(180deg,rgba(8,5,5,0) 0%,rgba(8,5,5,0) 78%,rgba(8,5,5,.85) 90%,rgba(8,5,5,.95) 100%)}
+  .hero .top{position:absolute;z-index:3;left:84px;right:84px;top:80px}
+  .kicker{font-size:26px;font-weight:800;letter-spacing:.32em;color:var(--accent);text-transform:uppercase}
+  .hero h1{font-family:var(--title);font-style:italic;font-weight:700;font-size:112px;line-height:1.0;margin:22px 0 0 -.09em}
+  .hero .bottom{position:absolute;z-index:3;left:84px;right:84px;bottom:82px;display:flex;justify-content:space-between;align-items:flex-end}
+  .hero .sub{font-size:38px;line-height:1.3;font-weight:500}
+  .hero .sub b{color:#f8e6b6;font-weight:800}
+  .swipe{font-size:30px;font-weight:800;letter-spacing:.08em;color:#0b0807;background:var(--gold);padding:18px 30px;border-radius:999px;white-space:nowrap}
+
+  /* proizvod */
+  .prod .frame{position:absolute;left:150px;top:96px;width:780px;height:975px;border-radius:26px;overflow:hidden;
+    box-shadow:0 40px 90px rgba(0,0,0,.65),0 0 0 2px rgba(216,178,108,.55)}
+  .prod .frame img{width:100%;height:100%;object-fit:cover}
+  .prod .num{position:absolute;left:62px;top:96px;font-family:var(--title);font-style:italic;font-size:64px;line-height:1;writing-mode:vertical-rl;transform:rotate(180deg)}
+  .prod .logo{right:40px;top:30px;height:52px;opacity:.9}
+  .prod .cap{position:absolute;left:84px;right:84px;bottom:66px;display:flex;justify-content:space-between;align-items:center;gap:30px}
+  .prod .name{font-family:var(--title);font-size:46px;line-height:1.12;font-weight:600}
+  .prod .note{font-size:28px;color:var(--muted);margin-top:8px;font-weight:500}
+  .pill{flex:none;font-size:54px;font-weight:800;color:#0b0807;background:var(--gold);padding:14px 34px;border-radius:999px}
+
+  /* poziv */
+  .cta{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 90px}
+  .cta .logo{position:static;height:120px;margin-bottom:56px}
+  .cta h2{font-family:var(--title);font-style:italic;font-weight:700;font-size:92px;line-height:1.05;margin:0 0 30px}
+  .cta .q{font-size:38px;line-height:1.4;margin-bottom:60px}
+  .cta ul{list-style:none;margin:0;padding:38px 0 0;border-top:2px solid rgba(216,178,108,.45);font-size:34px;line-height:1.75;font-weight:500}
+  .cta li b{color:#f8e6b6}
+  .grid{position:absolute;left:84px;right:84px;top:405px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .grid img{width:100%;aspect-ratio:1/0.82;object-fit:cover;object-position:50% 48%;border-radius:20px;box-shadow:0 20px 50px rgba(0,0,0,.6),0 0 0 2px rgba(216,178,108,.5)}
+  .hero2 .top{position:absolute;left:84px;right:84px;top:84px;z-index:3}
+  .hero2 h1{font-family:var(--title);font-style:italic;font-weight:700;font-size:112px;line-height:1.0;margin:22px 0 0 -.09em}
+  .hero2 .bottom{position:absolute;z-index:3;left:84px;right:84px;bottom:70px;display:flex;justify-content:space-between;align-items:center}
+  .hero2 .sub{font-size:36px;font-weight:500}.hero2 .sub b{color:#f8e6b6;font-weight:800}
+</style>
+</head>
+<body>
+<section data-slide class="hero2">
+  <div class="sparks"></div>
+  <div class="top"><div class="kicker">Za novogodišnju noć</div>
+  <h1><span class="gold">Prstenje<br>s karakterom.</span></h1></div>
+  <div class="grid"><img src="../../materijali/web/pr_otv_mat.jpg"><img src="../../materijali/web/pr_skulpt.jpg"><img src="../../materijali/web/pr_otv_tal.jpg"><img src="../../materijali/web/pr_urezi.jpg"></div>
+  <div class="bottom"><div class="sub">Srebro s pozlatom · <b>od 77 KM</b></div><div class="swipe">LISTAJTE →</div></div>
+</section>
+<section data-slide class="prod"><div class="sparks"></div><div class="num"><span class="gold">01</span></div>
+  <img class="logo" src="../../brend/logo-zlatni.png"><div class="frame"><img src="../../materijali/web/pr_otv_mat.jpg"></div>
+  <div class="cap"><div><div class="name">Otvoreni, mat završna obrada</div><div class="note">Srebro s pozlatom · 7,3 g</div></div><div class="pill">110 KM</div></div></section>
+<section data-slide class="prod"><div class="sparks"></div><div class="num"><span class="gold">02</span></div>
+  <img class="logo" src="../../brend/logo-zlatni.png"><div class="frame"><img src="../../materijali/web/pr_skulpt.jpg"></div>
+  <div class="cap"><div><div class="name">Skulpturalni, mat</div><div class="note">Srebro s pozlatom · 7,6 g</div></div><div class="pill">114 KM</div></div></section>
+<section data-slide class="prod"><div class="sparks"></div><div class="num"><span class="gold">03</span></div>
+  <img class="logo" src="../../brend/logo-zlatni.png"><div class="frame"><img src="../../materijali/web/pr_otv_tal.jpg"></div>
+  <div class="cap"><div><div class="name">Otvoreni talasasti</div><div class="note">Srebro s pozlatom · 5,63 g</div></div><div class="pill">84 KM</div></div></section>
+<section data-slide class="prod"><div class="sparks"></div><div class="num"><span class="gold">04</span></div>
+  <img class="logo" src="../../brend/logo-zlatni.png"><div class="frame"><img src="../../materijali/web/pr_urezi.jpg"></div>
+  <div class="cap"><div><div class="name">Sa talasastim urezima</div><div class="note">Srebro s pozlatom · 5,15 g</div></div><div class="pill">77 KM</div></div></section>
+<section data-slide class="cta"><div class="sparks"></div><img class="logo" src="../../brend/logo-zlatni.png">
+  <h2><span class="gold">Koji je<br>vaš stil?</span></h2><div class="q">Napišite broj u komentar 👇</div>
+  <ul><li>📍 <b>Prekinute mladosti 8, Tuzla</b></li><li>📦 Dostava u cijeloj BiH · plaćanje pouzećem</li><li>✨ Certifikat uz svaki komad</li></ul></section>
+</body></html>
