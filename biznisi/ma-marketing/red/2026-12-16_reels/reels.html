@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="bs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: Bahn; src: url("assets/fonts/bahnschrift.ttf"); font-weight: 300 700; font-stretch: 75% 100%; }
+      @font-face { font-family: GeoR; src: url("assets/fonts/georgia.ttf"); }
+      @font-face { font-family: Geo; src: url("assets/fonts/georgiai.ttf"); font-style: italic; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #f3ede2; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #f3ede2; color: #1d1a16; }
+      .scena { position: absolute; inset: 0; background: #f3ede2; }
+      .h { font-family: GeoR; position: absolute; left: 84px; right: 70px; font-size: 128px; line-height: 1.02; letter-spacing: -2px; }
+      .h i { font-family: Geo; font-style: italic; color: #b3261e; }
+      .k { font-family: Bahn; font-weight: 700; font-size: 34px; letter-spacing: 8px; color: #b3261e; position: absolute; left: 90px; text-transform: uppercase; }
+      #mc { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+      .blokovi { position: absolute; left: 90px; top: 1180px; display: grid; grid-template-columns: repeat(6, 132px); gap: 14px; }
+      .bl { width: 132px; height: 132px; background: #e2d8c6; border-radius: 6px; }
+      .bl.on { background: #b3261e; box-shadow: inset 0 -10px 0 #8a1b15; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="13.5" data-motion-blur="on" data-width="1080" data-height="1920" data-layout-allow-overflow>
+      <video id="mc" class="clip" src="assets/brend.mp4" data-start="0" data-duration="4.5" data-track-index="0" muted playsinline data-layout-allow-occlusion></video>
+
+      <div id="sB" class="scena clip" data-start="4.5" data-duration="2.5" data-track-index="1">
+        <div class="k" style="top: 520px">Istina koju niko ne voli</div>
+        <div id="bN" class="h" style="top: 600px">Niko ne kupi<br />poslije jedne<br /><i>objave.</i></div>
+      </div>
+
+      <div id="sC" class="scena clip" data-start="7" data-duration="3" data-track-index="1">
+        <div id="cN" class="h" style="top: 480px">Kupi kad vas<br /><i>viđa sedmicama.</i></div>
+        <div class="blokovi" id="blokovi">
+          <div class="bl"></div><div class="bl"></div><div class="bl"></div><div class="bl"></div><div class="bl"></div><div class="bl"></div>
+          <div class="bl"></div><div class="bl"></div><div class="bl"></div><div class="bl"></div><div class="bl"></div><div class="bl"></div>
+        </div>
+      </div>
+
+      <div id="sD" class="scena clip" data-start="10" data-duration="3.5" data-track-index="1">
+        <div id="eW" style="position:absolute;inset:0">
+          <div style="position:absolute;left:84px;top:300px;font:400 96px/1 GeoR">MA</div>
+          <div style="position:absolute;left:88px;top:400px;font:700 30px Bahn;letter-spacing:10px;color:#8a8175">MARKETING</div>
+          <div class="h" style="top: 620px; font-size: 92px">Pošalji ovo nekome<br />ko je odustao poslije<br /><i>tri objave.</i></div>
+          <div style="position:absolute;left:90px;top:1100px;font:700 34px Bahn;letter-spacing:3px;color:#8a8175;line-height:1.6">SADRŽAJ · REELS · STRATEGIJA<br />ma-digitalmarketing.com</div>
+        </div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      var B = 0.5;
+      var tl = gsap.timeline({ paused: true });
+      tl.fromTo("#bN", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.35, ease: "expo.out" }, 4.5);
+      tl.fromTo("#cN", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.35, ease: "expo.out" }, 7);
+      document.querySelectorAll("#blokovi .bl").forEach(function (el, i) {
+        tl.fromTo(el, { scale: 0.6, backgroundColor: "#e2d8c6" }, { scale: 1, backgroundColor: "#b3261e", boxShadow: "inset 0 -10px 0 #8a1b15", duration: 0.12, ease: "back.out(2)" }, 7.5 + i * 0.18);
+      });
+      tl.fromTo("#eW", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.35, ease: "expo.out" }, 10);
+      tl.set({}, {}, 13.5);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

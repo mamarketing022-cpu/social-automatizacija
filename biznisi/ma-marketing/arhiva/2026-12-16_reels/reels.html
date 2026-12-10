@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="bs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: Bahn; src: url("assets/fonts/bahnschrift.ttf"); font-weight: 300 700; font-stretch: 75% 100%; }
+      @font-face { font-family: Geo; src: url("assets/fonts/georgiai.ttf"); font-style: italic; }
+      @font-face { font-family: GeoR; src: url("assets/fonts/georgia.ttf"); }
+      @font-face { font-family: Ink; src: url("assets/fonts/Inkfree.ttf"); }
+      :root { --crvena: #ff2b1c; --bijela: #f6f5f1; --crna: #0a0a0a; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: var(--crna); }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--crna); color: var(--bijela); }
+      .scena { position: absolute; inset: 0; }
+      .h { font-family: Bahn; font-weight: 700; font-stretch: 75%; line-height: 0.98; text-transform: uppercase; position: absolute; left: 80px; white-space: nowrap; }
+      .h em { font-style: normal; color: var(--crvena); }
+      .k { font-family: Geo; font-style: italic; position: absolute; left: 84px; right: 84px; color: #d6d5d0; }
+      .traka { position: absolute; left: 60px; background: #0a0a0a; color: #f6f5f1; padding: 18px 30px 14px; font-family: Bahn; font-weight: 700; font-stretch: 75%; text-transform: uppercase; font-size: 104px; line-height: 1; white-space: nowrap; box-shadow: 0 20px 50px #0006; }
+      .traka em { font-style: normal; color: var(--crvena); }
+      #mapa { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="13.5" data-motion-blur="on" data-width="1080" data-height="1920" data-layout-allow-overflow>
+
+      <!-- A: mapa -->
+      <video id="mapa" class="clip" src="assets/ai.mp4" data-start="0" data-duration="5" data-track-index="0" muted playsinline data-layout-allow-occlusion></video>
+      <div id="sA" class="scena clip" data-start="0" data-duration="5" data-track-index="1" data-layout-allow-overlap data-layout-allow-overflow>
+        <div id="t1" class="traka" style="top: 1180px">Niko vam ne kaže</div>
+        <div id="t2" class="traka" style="top: 1300px">ovo o <em>AI pretrazi.</em></div>
+        <div id="t3" class="traka" style="top: 1180px; opacity: 0">AI kupca</div>
+        <div id="t4" class="traka" style="top: 1300px; opacity: 0">pošalje <em>ovdje.</em></div>
+      </div>
+
+      <!-- B: crveno -->
+      <div id="sB" class="scena clip" data-start="5" data-duration="2" data-track-index="1" style="background: var(--crvena)">
+        <div id="bN" class="h" style="top: 640px; font-size: 230px; color: #0a0a0a">A vas<br />ne zna.</div>
+      </div>
+
+      <!-- C: rješenje -->
+      <div id="sC" class="scena clip" data-start="7" data-duration="3" data-track-index="1">
+        <div id="cK" class="k" style="top: 480px; font-size: 64px">Prije nego što vas preporuči, AI čita:</div>
+        <div id="c1" class="h" style="top: 660px; font-size: 150px">Google profil.</div><div id="c2" class="h" style="top: 830px; font-size: 150px">Recenzije.</div><div id="c3" class="h" style="top: 1000px; font-size: 150px"><em>Sajt.</em></div>
+      </div>
+
+      <!-- D: kraj -->
+      <div id="sD" class="scena clip" data-start="10" data-duration="3.5" data-track-index="1">
+        <div id="eW" style="position:absolute;inset:0">
+          <div style="position:absolute;left:80px;top:230px;font:400 96px/1 GeoR">MA</div>
+          <div style="position:absolute;left:84px;top:330px;font:400 34px Bahn;letter-spacing:10px;color:#8f8e8a">MARKETING</div>
+          <div class="h" style="top: 560px; font-size: 134px">Pošalji ovo<br />nekome koga<br /><em>AI ne zna.</em></div>
+          <div style="position:absolute;left:84px;top:1080px;font:400 40px Bahn;font-stretch:87%;color:#b5b4b0;line-height:1.5">SEO I AI OPTIMIZACIJA · GOOGLE MAPE<br />ma-digitalmarketing.com</div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      var B = 0.5;
+      var tl = gsap.timeline({ paused: true });
+
+      // A: prvi par je tu od prvog kadra, drugi par na 2.6 s
+      tl.fromTo(["#t1", "#t2"], { x: -40 }, { x: 0, duration: 0.6, ease: "power2.out" }, 0);
+      tl.to(["#t1", "#t2"], { opacity: 0, duration: 0.12 }, 2.42);
+      tl.fromTo("#t3", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.22, ease: "expo.out" }, 2.5);
+      tl.fromTo("#t4", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.22, ease: "expo.out" }, 2.5 + B / 2);
+
+      // B
+      tl.fromTo("#bN", { opacity: 0, scale: 1.25, transformOrigin: "0% 50%", filter: "blur(10px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.22, ease: "expo.out" }, 5);
+
+      // C
+      tl.fromTo("#cK", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out" }, 7);
+      ["#c1","#c2","#c3"].forEach(function (c, i) { tl.fromTo(c, { opacity: 0, scale: 1.2, transformOrigin: "0% 50%", filter: "blur(10px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.2, ease: "expo.out" }, 7.5 + i * B); });
+
+      // D
+      tl.fromTo("#eW", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out" }, 10);
+      tl.set({}, {}, 13.5);
+
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

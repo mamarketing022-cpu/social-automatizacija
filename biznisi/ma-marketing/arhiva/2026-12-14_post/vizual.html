@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="bs"><head><meta charset="utf-8"><style>
+@font-face{font-family:Bahn;src:url('file:///C:/Windows/Fonts/bahnschrift.ttf');font-weight:300 700;font-stretch:75% 100%}
+@font-face{font-family:Ink;src:url('file:///C:/Windows/Fonts/Inkfree.ttf')}
+@font-face{font-family:Geo;src:url('file:///C:/Windows/Fonts/georgiai.ttf');font-style:italic}
+@font-face{font-family:Sui;src:url('file:///C:/Windows/Fonts/segoeui.ttf')}
+@font-face{font-family:Sui;src:url('file:///C:/Windows/Fonts/seguisb.ttf');font-weight:600}
+:root{--c:#FF2B1C}
+html,body{margin:0;background:#0a0a0a}
+[data-slide]{position:relative;width:1080px;height:1350px;overflow:hidden;color:#f6f5f1;
+ background:radial-gradient(900px 700px at 50% 28%,#26100e 0%,#0a0a0a 68%)}
+.chat{position:absolute;left:80px;right:80px;top:80px;background:#f3f2ee;border-radius:30px;color:#151515;font-family:Sui;box-shadow:0 60px 120px #000d;overflow:hidden}
+.bar{display:flex;align-items:center;gap:16px;padding:22px 32px;border-bottom:2px solid #e0dfd9;font:600 28px Sui}
+.dot{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#3a3a40,#151515);display:flex;align-items:center;justify-content:center}
+.dot:after{content:"";width:14px;height:14px;border-radius:50%;border:4px solid #f3f2ee}
+.ja{margin:30px 32px 0 auto;width:fit-content;max-width:640px;background:#151515;color:#fff;border-radius:26px 26px 6px 26px;padding:20px 28px;font:400 34px/1.3 Sui}
+.ai{padding:26px 32px 34px;font:400 31px/1.45 Sui}
+.ai b{font-weight:600}
+.r{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #e0dfd9}
+.r span{color:#c88a00}
+.pen{position:absolute;font-family:Ink;font-weight:700;color:var(--c);white-space:nowrap;line-height:1}
+h1{position:absolute;left:80px;top:860px;margin:0;font:700 118px/0.98 Bahn;font-stretch:75%;text-transform:uppercase;white-space:nowrap}
+h1 em{font-style:normal;color:var(--c)}
+.pod{position:absolute;left:84px;right:84px;top:1112px;font:italic 38px/1.32 Geo;color:#d6d5d0}
+.dno{position:absolute;left:48px;right:48px;bottom:36px;display:flex;justify-content:space-between;font:400 22px Bahn;letter-spacing:1px;color:#9a9994;border-top:2px solid #262626;padding-top:14px}
+</style></head><body>
+<section data-slide>
+ <div class="chat">
+  <div class="bar"><div class="dot"></div>AI asistent</div>
+  <div class="ja">Koji frizer u Tuzli ima dobre recenzije?</div>
+  <div class="ai">Evo nekoliko prijedloga:
+   <div class="r"><b>1. Salon A</b><span>★ 4,9</span></div>
+   <div class="r"><b>2. Salon B</b><span>★ 4,8</span></div>
+   <div class="r"><b>3. Salon C</b><span>★ 4,8</span></div>
+   <div class="r" style="border:0;color:#b9b8b2"><b style="font-weight:400">4. vaš biznis?</b><span style="color:#c9c8c2">nema podataka</span></div></div>
+ </div>
+ <svg style="position:absolute;left:0;top:0" width="1080" height="1350" fill="none" stroke="#FF2B1C" stroke-width="7" stroke-linecap="round"><path d="M330 746 C300 720,250 700,210 676"/><path d="M226 662 L206 676 L232 690"/></svg>
+ <div class="pen" style="left:350px;top:730px;font-size:64px;transform:rotate(-4deg)">a vi?</div>
+ <h1>AI preporučuje.<br><em>Jeste li na listi?</em></h1>
+ <div class="pod">AI asistenti preporuke grade iz javnih podataka:<br>Google profila, recenzija i sajta.</div>
+ <div class="dno"><span>@marketing.ma1 · MA MARKETING</span><span>ma-digitalmarketing.com</span></div>
+</section></body></html>

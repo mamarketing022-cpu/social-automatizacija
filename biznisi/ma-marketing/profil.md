@@ -31,6 +31,9 @@
 - vrijeme_objave: 14:00
 
 ## Posebne upute od korisnika
+- Ne ponavljati isti izgled ni temu iz sedmice u sedmicu (korisnik 10.12.2026.: „pravi mi iste objave kao prošle sedmice“).
+  Svake sedmice drugi vizuelni stil (svijetlo/tamno, foto, 3D, ilustracija, plakat) i druge teme iz usluga
+  (reklame, sajt, slikanje proizvoda, reels, copywriting, lokalni SEO). Pobjednički format koristiti, ali ne svake sedmice isti.
 - Reelsi imaju VLASTITU muziku komponovanu u kodu (Tone.js + pravi instrumenti, projekat D:/AI-Tools/ma-muzika), rezovi na udarcima;
   ne Pixabay pjesmu ni gomilu zvučnih efekata (korisnik 28.11.2026.: stari zvuk „očajan“, nova muzika „dobra je“).
 - Reelsi do ~13 s, pokret i stvaran prizor u prvom kadru, poenta u prve 3 s (analiza 28.11.: doseg 150–500 sa snimkom u pokretu, ~20 s tekstom na crnom).
