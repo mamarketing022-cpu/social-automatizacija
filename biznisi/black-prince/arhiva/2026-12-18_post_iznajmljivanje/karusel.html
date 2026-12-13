@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="bs">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,700&family=Manrope:wght@500;700;800&display=block" rel="stylesheet">
+<style>
+  :root{--w:1080px;--h:1350px;--pine:#0f2a20;--pine2:#1b4433;--gold:#d8b46a;--cream:#f4ead6;
+        --goldg:linear-gradient(100deg,#f7e3b0,#d2a957 45%,#f3dca0 70%,#a8834a)}
+  html,body{margin:0;background:#000}
+  [data-slide]{position:relative;overflow:hidden;box-sizing:border-box;width:var(--w);height:var(--h);
+    font-family:'Manrope',sans-serif;color:var(--cream);background:radial-gradient(110% 80% at 50% 10%,var(--pine2),var(--pine) 65%)}
+  .photo{position:absolute;inset:0}
+  .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+  .photo::after{content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(10,30,22,.85) 0%,rgba(10,30,22,.25) 30%,rgba(10,30,22,0) 48%,rgba(10,30,22,.35) 62%,rgba(10,30,22,.96) 84%)}
+  .layer{position:relative;z-index:1}
+  .top{position:absolute;top:56px;left:0;right:0;display:flex;flex-direction:column;align-items:center;z-index:1}
+  .top img{height:104px}
+  .kick{margin-top:14px;font-weight:800;letter-spacing:.34em;font-size:22px;color:var(--gold)}
+  .bottom{position:absolute;left:80px;right:80px;bottom:80px;z-index:1;text-align:center}
+  h1{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:104px;line-height:.98;margin:0;
+     padding:0 .1em;background:var(--goldg);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{font-size:34px;font-weight:600;margin-top:20px;color:#efe4cc}
+  .swipe{margin-top:30px;font-size:24px;font-weight:800;letter-spacing:.3em;color:var(--gold)}
+  /* slajd 2 */
+  .s2{padding:90px 84px;display:flex;flex-direction:column;align-items:center}
+  .s2 h2{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:92px;line-height:1;margin:26px 0 10px;
+     padding:0 .1em;background:var(--goldg);-webkit-background-clip:text;background-clip:text;color:transparent;text-align:center}
+  .s2 .lead{font-size:32px;color:#e9dcc2;text-align:center;margin-bottom:40px}
+  .list{width:100%;border-top:2px solid rgba(216,180,106,.5)}
+  .item{display:flex;align-items:center;gap:26px;padding:22px 10px;border-bottom:2px solid rgba(216,180,106,.25);font-size:38px;font-weight:700}
+  .item span{font-size:40px;width:56px;text-align:center}
+  .note{font-size:26px;color:#bfb196;margin-top:18px;align-self:flex-start}
+  .price{margin-top:40px;display:flex;align-items:center;gap:28px}
+  .tag{background:var(--gold);color:var(--pine);font-weight:800;font-size:84px;padding:14px 40px;border-radius:22px;line-height:1}
+  .tagtxt{font-size:30px;line-height:1.25;font-weight:700}
+  .cta{margin-top:40px;font-size:30px;font-weight:800;letter-spacing:.22em;color:var(--gold)}
+  .handle{position:absolute;bottom:40px;left:0;right:0;text-align:center;font-size:22px;letter-spacing:.2em;color:#9f9479}
+  .snow{position:absolute;color:rgba(255,255,255,.25);font-size:28px}
+</style>
+</head>
+<body>
+<section data-slide>
+  <div class="photo"><img src="foto.png"></div>
+  <div class="top"><img src="logo.png"><div class="kick">NOVOGODIŠNJE DRUŽENJE KOD KUĆE?</div></div>
+  <div class="bottom">
+    <h1>Black Prince<br>dolazi s tobom</h1>
+    <div class="sub">Nargila na 24 sata, spremna za tvoju ekipu.</div>
+    <div class="swipe">PREVUCI →</div>
+  </div>
+</section>
+<section data-slide class="s2">
+  <span class="snow" style="left:50px;top:60px">❄</span><span class="snow" style="right:70px;top:120px">❄</span>
+  <span class="snow" style="left:120px;bottom:180px;font-size:22px">❄</span><span class="snow" style="right:50px;bottom:260px">❄</span>
+  <img src="logo.png" style="height:96px">
+  <h2>Šta dobiješ</h2>
+  <div class="lead">Iznajmljivanje nargile 24h – sve za druženje kod kuće.</div>
+  <div class="list">
+    <div class="item"><span>💨</span>Nargila</div>
+    <div class="item"><span>🍇</span>3 doze okusa</div>
+    <div class="item"><span>🔥</span>Kocke ugljena</div>
+    <div class="item"><span>✨</span>Čup, mašice i pipci</div>
+  </div>
+  <div class="note">* Grijač nije uključen.</div>
+  <div class="price"><div class="tag">24 KM</div><div class="tagtxt">za 24 sata<br>nargile kod kuće</div></div>
+  <div class="cta">NARUČI U DM 👑</div>
+  <div class="handle">@BLACKPRINCELOUNGE • TUZLA</div>
+</section>
+</body>
+</html>

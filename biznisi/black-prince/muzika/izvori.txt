@@ -23,3 +23,19 @@ bp_original_beat_124bpm.wav
 bp_original_beat_132bpm.wav
   Originalni beat napravljen u kodu (D:/tools/bp-work/beat.py, 132 BPM), bez tuđih semplova.
   Korišteno: red/2026-12-09_reels
+
+bp_original_beat_118bpm.wav
+  Originalni beat napravljen u kodu (D:/tools/bp-work/beat.py, 118 BPM), bez tuđih semplova.
+  Korišteno: red/2026-12-09_reels (POV ulazak)
+
+bp_original_beat_100bpm.wav
+  Originalni beat napravljen u kodu (beat.py, 100 BPM), bez tuđih semplova.
+  Korišteno: red/2026-12-16_reels (ASMR)
+
+bp_original_beat_118bpm_b.wav
+  Originalni beat napravljen u kodu (beat.py, 118 BPM), bez tuđih semplova.
+  Korišteno: red/2026-12-16_reels (od prvog žara do zadnje pjesme)
+
+Hazy After Hours – Alejandro Magaña (A. M.), Mixkit (Mixkit Stock Music Free License)
+  https://assets.mixkit.co/music/132/132.mp3 (fajl u D:/tools/bp-work/v13/assets, ne commitati)
+  Korišteno: red/2026-12-16_reels (večer kod nas)
