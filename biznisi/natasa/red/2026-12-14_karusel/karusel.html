@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="bs">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,900;1,500&family=EB+Garamond:wght@400;500&family=Montserrat:wght@600;700;800&display=block" rel="stylesheet">
+<style>
+  :root { --gold:#c39a5c; --goldl:#e6cc93; --cream:#f6eee6; --frost:#e9eef5; }
+  html, body { margin:0; background:#000; }
+  [data-slide] { position:relative; overflow:hidden; box-sizing:border-box; width:1080px; height:1350px; color:var(--cream); font-family:'EB Garamond', serif;
+    background: radial-gradient(900px 800px at 70% 20%, #5e1528 0%, #2b0812 60%, #1a040a 100%); }
+  .snow { position:absolute; inset:0; opacity:.55;
+    background-image: radial-gradient(circle, rgba(255,255,255,.9) 0 2px, transparent 3px), radial-gradient(circle, rgba(255,255,255,.6) 0 1.5px, transparent 2.5px), radial-gradient(circle, rgba(230,204,147,.7) 0 1.5px, transparent 2.5px);
+    background-size: 170px 170px, 110px 110px, 230px 230px; background-position: 20px 30px, 70px 90px, 140px 10px; }
+  .flake { position:absolute; font-size:60px; color:rgba(233,238,245,.5); }
+  .logo { position:absolute; left:70px; top:62px; width:92px; }
+  .brand { position:absolute; left:176px; top:100px; font-family:Montserrat; font-weight:700; font-size:22px; letter-spacing:.3em; text-transform:uppercase; color:var(--goldl); }
+  .kick { font-family:Montserrat; font-weight:800; font-size:26px; letter-spacing:.3em; text-transform:uppercase; color:var(--goldl); }
+  h1, h2 { font-family:'Playfair Display'; font-style:italic; font-weight:500; margin:0; padding:0 .08em; margin-left:-.08em; line-height:1.02; }
+  h1 { font-size:124px; } h2 { font-size:100px; }
+  .gold { background:linear-gradient(100deg,#f7e3b0,#c9a86a 45%,#f3dca0 70%,#a8834a); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .frost { background:linear-gradient(100deg,#ffffff,#dfe8f3 50%,#b9c9dc); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .txt { position:absolute; left:80px; width:920px; }
+  p { font-size:46px; line-height:1.22; margin:20px 0 0; color:#ecdcd0; font-variant-numeric:lining-nums; }
+  .foot { position:absolute; left:80px; bottom:64px; font-family:Montserrat; font-weight:700; font-size:22px; letter-spacing:.26em; text-transform:uppercase; color:var(--gold); }
+  .bignum { font-family:'Playfair Display'; font-weight:900; font-variant-numeric:lining-nums; font-size:240px; line-height:1; }
+  .chip { display:inline-block; border:2px solid var(--goldl); border-radius:60px; padding:16px 30px; margin:0 12px 18px 0; font-family:Montserrat; font-weight:700; font-size:30px; color:var(--cream); background:rgba(0,0,0,.2); }
+  .chip.on { background:var(--goldl); color:#26060f; }
+  .pill { display:inline-block; background:var(--goldl); color:#26060f; font-family:Montserrat; font-weight:800; font-size:40px; padding:22px 56px; border-radius:60px; }
+  .pen { position:absolute; }
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section data-slide>
+  <div class="snow"></div>
+  <img class="logo" src="logo.png"><div class="brand">Kozmetički salon Nataša</div>
+  <!-- Dermapen ilustracija -->
+  <svg class="pen" style="left:610px;top:180px" width="380" height="640" viewBox="0 0 380 640">
+    <defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#b8b3ae"/><stop offset=".45" stop-color="#ffffff"/><stop offset="1" stop-color="#a9a29c"/></linearGradient>
+      <linearGradient id="g2" x1="0" x2="1"><stop offset="0" stop-color="#a8834a"/><stop offset=".5" stop-color="#f7e3b0"/><stop offset="1" stop-color="#a8834a"/></linearGradient></defs>
+    <g transform="rotate(28 190 320)">
+      <rect x="150" y="40" width="80" height="420" rx="38" fill="url(#g1)"/>
+      <rect x="150" y="300" width="80" height="26" fill="url(#g2)"/>
+      <rect x="166" y="120" width="48" height="12" rx="6" fill="#26060f" opacity=".6"/>
+      <path d="M156 460 L224 460 L208 560 L172 560 Z" fill="url(#g1)"/>
+      <rect x="176" y="560" width="28" height="22" rx="4" fill="#d9d4cf"/>
+      <g fill="#f7e3b0"><circle cx="182" cy="592" r="3"/><circle cx="190" cy="596" r="3"/><circle cx="198" cy="592" r="3"/></g>
+    </g>
+  </svg>
+  <div class="flake" style="left:140px;top:250px">❄</div><div class="flake" style="left:470px;top:420px;font-size:40px">❄</div>
+  <div class="txt" style="top:820px">
+    <div class="kick">Microneedling · Dermapen</div>
+    <h1 style="margin-top:14px">Zima je sezona <span class="frost">microneedlinga.</span></h1>
+  </div>
+  <div class="foot">Listajte →</div>
+</section>
+
+<!-- 2 -->
+<section data-slide>
+  <div class="snow"></div>
+  <img class="logo" src="logo.png"><div class="brand">Kozmetički salon Nataša</div>
+  <div class="txt" style="top:300px">
+    <div class="kick">Zašto baš sada?</div>
+    <div class="frost" style="margin-top:30px;font-size:200px;line-height:1">❄</div>
+    <h2 style="margin-top:20px">Manje sunca,<br><span class="gold">više obnove.</span></h2>
+    <p style="margin-top:40px">Jesen i zima su idealno vrijeme za obnovu kože, jer je izlaganje suncu manje.</p>
+  </div>
+</section>
+
+<!-- 3 -->
+<section data-slide>
+  <div class="snow"></div>
+  <img class="logo" src="logo.png"><div class="brand">Kozmetički salon Nataša</div>
+  <div class="txt" style="top:280px">
+    <div class="kick">Kako izgleda tretman</div>
+    <div class="bignum gold" style="margin-top:24px">45–60</div>
+    <h2 style="margin-top:-10px">minuta</h2>
+    <p style="margin-top:44px">Dermapenom u kožu uvodimo profesionalni koktel Skinderma. Odmah nakon tretmana koža može biti blago crvena i topla.</p>
+  </div>
+</section>
+
+<!-- 4 -->
+<section data-slide>
+  <div class="snow"></div>
+  <img class="logo" src="logo.png"><div class="brand">Kozmetički salon Nataša</div>
+  <div class="txt" style="top:260px">
+    <div class="kick">Koktel po mjeri vaše kože</div>
+    <h2 style="margin-top:16px">Jedan tretman,<br><span class="gold">pet protokola.</span></h2>
+    <div style="margin-top:60px">
+      <span class="chip on">GHK-Cu + NAD+</span><span class="chip">NAD+ revitalizacija</span><span class="chip">Egzozomi</span><span class="chip">Yaqoot Glow</span><span class="chip">Microneedling Refresh</span>
+    </div>
+    <p style="margin-top:40px">Prvi smo u Tuzli s koktelom <b style="color:var(--goldl);font-weight:500">GHK-Cu + NAD+</b>.</p>
+  </div>
+</section>
+
+<!-- 5 -->
+<section data-slide>
+  <div class="snow"></div>
+  <img class="logo" src="logo.png"><div class="brand">Kozmetički salon Nataša</div>
+  <div class="flake" style="left:470px;top:250px;font-size:120px;color:rgba(230,204,147,.8)">❄</div>
+  <div class="txt" style="top:480px;text-align:center">
+    <h2>Iskoristite zimu</h2>
+    <h2 class="gold">za svoju kožu.</h2>
+    <p style="margin-top:34px">Koji koktel je pravi za vas, kažemo vam nakon procjene kože. Konsultacije su besplatne.</p>
+    <div style="margin-top:50px"><span class="pill">061 676 220</span></div>
+  </div>
+  <div class="foot" style="left:0;width:1080px;text-align:center">Bosne Srebrene bb · Tuzla</div>
+</section>
+
+</body>
+</html>
