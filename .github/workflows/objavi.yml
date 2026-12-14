@@ -2,7 +2,13 @@ name: Objavi zakazane objave
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # svakih 15 minuta (GitHub zna kasniti nekoliko minuta)
+    # GitHub "svakih 15 minuta" pokreće tek nekoliko puta dnevno (14.12. nije pokrenuo objave),
+    # zato tačna vremena oko objava. Vrijeme je UTC (Sarajevo zimi = UTC+1, ljeti UTC+2):
+    # 14:00 objave -> 12:xx/13:xx UTC, 16:00 objave -> 14:xx/15:xx UTC, više pokušaja ako GitHub preskoči.
+    - cron: "3,18,33,48 12,13 * * *"
+    - cron: "3,18,33,48 14,15 * * *"
+    # Rezerva za ostala vremena (12:00, 17:00, 20:00...) i provjeru objavljenih.
+    - cron: "41 */2 * * *"
   workflow_dispatch: {}      # ručno pokretanje iz GitHub-a
 
 permissions:

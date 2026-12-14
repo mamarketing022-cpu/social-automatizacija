@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-14",
+  "datum": "2026-12-15",
   "vrijeme": "14:00",
   "tip": "karusel",
   "mediji": [
@@ -19,5 +19,6 @@
     "#kozmetickisalonnatasa"
   ],
   "izvor": "stranica /microneedling na sajtu salona; grafika bez fotografija (karusel.html)",
-  "status": "odobreno"
+  "status": "odobreno",
+  "napomena_pomjereno": "Pomjereno sa 14.12. na 15.12.: GitHub nije pokrenuo objavu 14.12."
 }
