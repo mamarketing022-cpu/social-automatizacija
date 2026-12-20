@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="bs">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Manrope:wght@500;700;800&display=block" rel="stylesheet">
+<style>
+  html,body{margin:0;background:#000}
+  *{font-variant-numeric:lining-nums}
+  .s{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:'Manrope',sans-serif;color:#e9eef8;
+     background:radial-gradient(90% 60% at 50% 105%, #1d2d5c 0%, #0d1531 45%, #05070f 100%)}
+  .star{position:absolute;border-radius:50%;background:#fff}
+  .top{position:absolute;top:70px;width:100%;text-align:center}
+  .kick{font-weight:800;letter-spacing:.42em;font-size:22px;color:#9fb3e0}
+  h1{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:128px;line-height:.92;margin:26px 0 0;
+     color:#f4efe2;letter-spacing:.01em}
+  h1 em{font-style:italic;font-weight:600;color:#e7c98a;padding:0 .06em}
+  .arc{position:absolute;left:90px;top:470px;width:900px;height:450px}
+  .big{position:absolute;top:690px;width:100%;text-align:center}
+  .big .n{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:150px;line-height:1;color:#fff}
+  .big .n small{font-size:70px;color:#9fb3e0;margin:0 10px 0 4px}
+  .big .l{font-size:26px;letter-spacing:.3em;color:#9fb3e0;font-weight:700;margin-top:6px}
+  .t{position:absolute;top:905px;font-size:28px;font-weight:700;color:#cfd9f0;text-align:center;width:200px}
+  .t b{display:block;font-family:'Cormorant Garamond',serif;font-size:58px;color:#f4efe2;line-height:1}
+  .foot{position:absolute;bottom:70px;width:100%;text-align:center}
+  .q{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:60px;color:#f4efe2}
+  .cta{margin-top:26px;display:flex;align-items:center;justify-content:center;gap:22px;font-weight:800;letter-spacing:.22em;font-size:24px;color:#e7c98a}
+  .cta img{height:96px}
+</style>
+</head>
+<body>
+<section class="s" data-slide>
+  <div id="stars"></div>
+  <div class="top">
+    <div class="kick">21. DECEMBAR • TUZLA</div>
+    <h1>Najduža noć<br><em>u godini</em></h1>
+  </div>
+  <svg class="arc" viewBox="0 0 900 450">
+    <defs><mask id="gap"><rect width="900" height="450" fill="#fff"/><circle cx="450" cy="70" r="62" fill="#000"/></mask><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#e7a35a"/><stop offset=".18" stop-color="#7d8fc9"/><stop offset=".82" stop-color="#7d8fc9"/><stop offset="1" stop-color="#e7a35a"/></linearGradient></defs>
+    <path mask="url(#gap)" d="M60 430 A390 390 0 0 1 840 430" fill="none" stroke="url(#g)" stroke-width="4" stroke-dasharray="2 14" stroke-linecap="round"/>
+    <circle cx="60" cy="430" r="12" fill="#e7a35a"/><circle cx="840" cy="430" r="12" fill="#e7a35a"/>
+    <mask id="m"><rect x="-60" y="-60" width="120" height="120" fill="#fff"/><circle r="44" cx="20" cy="-12" fill="#000"/></mask><g transform="translate(450 70)"><circle r="44" fill="#f4efe2" mask="url(#m)"/></g>
+  </svg>
+  <div class="big"><div class="n">15<small>h</small>12<small>min</small></div><div class="l">MRAKA</div></div>
+  <div class="t" style="left:50px">zalazak<b>16:08</b></div>
+  <div class="t" style="right:50px">izlazak<b>07:20</b></div>
+  <div class="foot">
+    <div class="q">Gdje ćeš ti provesti svoj dio?</div>
+    <div class="cta"><img src="logo.png">REZERVACIJE U DM</div>
+  </div>
+</section>
+<script>
+  const s=document.getElementById('stars');let x=7;const r=()=>{x=(x*9301+49297)%233280;return x/233280};
+  for(let i=0;i<150;i++){const d=document.createElement('div');d.className='star';const z=r()*2.6+.6;
+    d.style.cssText=`left:${r()*1080}px;top:${r()*1350*0.75}px;width:${z}px;height:${z}px;opacity:${.25+r()*.7}`;s.appendChild(d)}
+</script>
+</body>
+</html>
