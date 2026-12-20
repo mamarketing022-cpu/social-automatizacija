@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="bs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: SL; src: url("assets/fonts/segoeuil.ttf"); }
+      @font-face { font-family: SR; src: url("assets/fonts/segoeui.ttf"); }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; color: #fff; }
+      .scena { position: absolute; inset: 0; background: #000; }
+      .mal { position: absolute; left: 0; right: 0; text-align: center; font: 38px SR; color: #9a9a9a; letter-spacing: 1px; }
+      .vel { position: absolute; left: 0; right: 0; text-align: center; font: 150px/1.05 SL; letter-spacing: -3px; }
+      .red { position: absolute; left: 0; right: 0; text-align: center; font: 88px/1.25 SL; }
+      .tacka { position: absolute; left: 534px; width: 12px; height: 12px; border-radius: 50%; background: #fff; }
+      #dk { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="13.5" data-width="1080" data-height="1920" data-layout-allow-overflow>
+      <video id="dk" class="clip" src="assets/jedan.mp4" data-start="0" data-duration="4.6" data-track-index="0" muted playsinline data-layout-allow-occlusion></video>
+      <div id="sB" class="scena clip" data-start="4.6" data-duration="2.4" data-track-index="1">
+        <div class="tacka" style="top: 760px"></div>
+        <div id="bK" class="mal" style="top: 820px">u januaru</div>
+        <div id="bN" class="vel" style="top: 900px">jedan kanal.</div>
+      </div>
+      <div id="sC" class="scena clip" data-start="7" data-duration="3" data-track-index="1">
+        <div id="c1" class="red" style="top: 700px">jedna poruka.</div>
+        <div id="c2" class="red" style="top: 830px">jedan grad.</div>
+        <div id="c3" class="red" style="top: 960px">svake sedmice.</div>
+      </div>
+      <div id="sD" class="scena clip" data-start="10" data-duration="3.5" data-track-index="1">
+        <div id="d1" class="red" style="top: 760px; font-size: 64px; line-height: 1.35">pošalji ovo nekome<br />ko planira januar.</div>
+        <div id="d2" class="mal" style="top: 1060px">ma marketing · ma-digitalmarketing.com</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      var tl = gsap.timeline({ paused: true });
+      tl.fromTo("#bK", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 4.7);
+      tl.fromTo("#bN", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.6, ease: "power2.out" }, 5.0);
+      ["#c1", "#c2", "#c3"].forEach(function (c, i) { tl.fromTo(c, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 7.2 + i * 0.75); });
+      tl.fromTo("#d1", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 10.1);
+      tl.fromTo("#d2", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 10.8);
+      tl.set({}, {}, 13.5);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

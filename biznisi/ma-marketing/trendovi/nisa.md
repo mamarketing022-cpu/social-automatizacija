@@ -1,47 +1,46 @@
 # Trendovi u niši – ma-marketing
 
-Ažurirano: 10.12.2026. 12:44. Zadnjih 30 dana, nalozi iz `uzori.txt`.
+Ažurirano: 18.12.2026. 18:04. Zadnjih 30 dana, nalozi iz `uzori.txt`.
 Iskakanje = angažman objave / uobičajeni (medijan) angažman tog naloga; 3× znači 3 puta bolje od njihovog prosjeka.
 
 ## Praćeni nalozi
 
-- @garyvee: 12491535 pratilaca, 25 objava u 30 dana, medijan 1448
-- @hubspot: 666272 pratilaca, 11 objava u 30 dana, medijan 198
-- @buffer: 109686 pratilaca, 11 objava u 30 dana, medijan 86
-- @neilpatel: 682074 pratilaca, 25 objava u 30 dana, medijan 6
-- @hootsuite: 235308 pratilaca, 3 objava u 30 dana, medijan 70
-- @canva: 2660274 pratilaca, 24 objava u 30 dana, medijan 728
-- @agens.marketing: 2024 pratilaca, 1 objava u 30 dana, medijan 17
+- @garyvee: 12525920 pratilaca, 25 objava u 30 dana, medijan 104
+- @hubspot: 670237 pratilaca, 15 objava u 30 dana, medijan 206
+- @buffer: 109772 pratilaca, 12 objava u 30 dana, medijan 87
+- @neilpatel: 683019 pratilaca, 25 objava u 30 dana, medijan 51
+- @hootsuite: 234984 pratilaca, 6 objava u 30 dana, medijan 57
+- @canva: 2664412 pratilaca, 25 objava u 30 dana, medijan 563
+- @agens.marketing: 2019 pratilaca, 2 objava u 30 dana, medijan 17
 - @omedia.ba: 1176 pratilaca, 0 objava u 30 dana, medijan 5
-- @onzelabs: 300 pratilaca, 0 objava u 30 dana, medijan 29.5
+- @onzelabs: 302 pratilaca, 0 objava u 30 dana, medijan 29.5
 
 ## Koji format iskače
 
-- karusel: prosječno iskakanje 5.5× (15 objava)
-- reels: prosječno iskakanje 11.2× (68 objava)
-- slika: prosječno iskakanje 8.3× (16 objava)
-- video: prosječno iskakanje 25.2× (1 objava)
+- karusel: prosječno iskakanje 33.3× (15 objava)
+- reels: prosječno iskakanje 9.5× (83 objava)
+- slika: prosječno iskakanje 1.3× (12 objava)
 
 ## Hashtagovi u najboljim objavama
 
-#neilpatel (4), #aimarketing (3), #aisearch (2), #canva (2), #seo (1), #futureofsearch (1), #onlinereputation (1), #localseo (1), #googlebusinessprofile (1), #websiteoptimization (1), #uxwriting (1), #conversionrate (1), #marketingtips (1), #canvaai (1), #salestips (1)
+#mindset (1), #abundance (1), #inspiration (1), #canvapartner (1), #ad (1), #b2bmarketing (1), #salesstrategy (1), #aisearch (1), #leadgeneration (1), #neilpatel (1), #cora (1)
 
 ## Objave koje su najviše iskočile (ideje, ne kopirati)
 
 | Iskakanje | Nalog | Format | ♥ | 💬 | Pregledi | Hook (prvi red) | Link |
 |---|---|---|---|---|---|---|---|
-| 335.2× | @neilpatel | reels | 748 | 421 | 37804 | Here's what nobody tells you about AI search. Before it recommends your business | [otvori](https://www.instagram.com/reel/Dguo3ZSxXux/) |
-| 144.8× | @neilpatel | reels | 794 | 25 | 38380 | You don't need a bigger budget to show up in AI answers. You need a complete Goo | [otvori](https://www.instagram.com/reel/Dgst01JhxXZ/) |
-| 94.8× | @neilpatel | reels | 527 | 14 | 27762 | Nielsen Norman Group found people often leave a web page within 10 to 20 seconds | [otvori](https://www.instagram.com/reel/DgnkituBh_H/) |
-| 64.8× | @canva | slika | 44304 | 962 | – | After all, we’re all part of the same Teams. | [otvori](https://www.instagram.com/p/Dfq4usPl2Xv/) |
-| 44.5× | @canva | karusel | 28946 | 1142 | – | AI is everywhere. When and how you use it should always be your choice. | [otvori](https://www.instagram.com/p/Df7Fiw4kUH0/) |
-| 29.5× | @neilpatel | reels | 117 | 20 | 6951 | Every time Google's stock drops on an AI scare, the same headline comes back: Go | [otvori](https://www.instagram.com/reel/DgsEUoZOEDV/) |
-| 27.7× | @garyvee | reels | 38416 | 561 | 779849 | When you seek out wisdom your life will change … and the fact that you’ll also b | [otvori](https://www.instagram.com/reel/DgsKopbRJbW/) |
-| 25.2× | @garyvee | video | 35910 | 195 | – | Welcome to the first-ever episode of Slide & Reply, the show where you slide int | [otvori](https://www.instagram.com/video/DgvDF4RgM6B/) |
-| 21.7× | @neilpatel | slika | 64 | 22 | – | Did you know that price influences AI assistants' recommendations more than revi | [otvori](https://www.instagram.com/p/Dgn_OPAG8kv/) |
-| 18.2× | @neilpatel | reels | 58 | 17 | 4385 | You close when you take the call. Your team doesn't. You've never listened to th | [otvori](https://www.instagram.com/reel/DgqVV9viHKh/) |
-| 16.2× | @neilpatel | reels | 67 | 10 | 8700 | In 2023, Bill Gates said once you have your own AI agent, you'll never go to Ama | [otvori](https://www.instagram.com/reel/DgvSsqzgxGW/) |
-| 15.1× | @garyvee | karusel | 21326 | 195 | – | anyone under 30 needs to rwallllllt stop with this nonsense - you have your whol | [otvori](https://www.instagram.com/p/DgtG5xcjJ8N/) |
-| 14.0× | @neilpatel | slika | 45 | 13 | – | The next big opportunity in marketing is optimizing for agents. | [otvori](https://www.instagram.com/p/Dgqj8CPCCpM/) |
-| 12.7× | @neilpatel | slika | 31 | 15 | – | Does giving Google more control over your ads help or hurt profitability? | [otvori](https://www.instagram.com/p/DgtI8lzn9bt/) |
-| 12.6× | @garyvee | reels | 17628 | 228 | 623994 | Please fight for enjoyment … impact .. Fulfilment ..  | [otvori](https://www.instagram.com/reel/Dgqueh3Ai5Y/) |
+| 404.7× | @garyvee | karusel | 41058 | 343 | – | A little winter ❄️ talk to those who need it this morning ❤️❤️❤️‼️ | [otvori](https://www.instagram.com/p/DhDVGQdjHM4/) |
+| 222.0× | @garyvee | reels | 22307 | 261 | 488658 | Enough of this dwelling and believing that you aren’t great … too many are using | [otvori](https://www.instagram.com/reel/DhAvGtHRjWN/) |
+| 188.5× | @garyvee | reels | 19018 | 195 | 644530 | Once you master this.... Life changes forever - ❤️‼️ | [otvori](https://www.instagram.com/reel/Dg_Q-VSsWFM/) |
+| 134.5× | @garyvee | reels | 13439 | 184 | 408370 | The pain in the short term is worth the long term joy ….‘I know someone needs to | [otvori](https://www.instagram.com/reel/DhEgf6ZMMHk/) |
+| 68.2× | @garyvee | karusel | 6847 | 83 | – | Lean into your youth mindset …. It will make you happier :):):): happy holidays  | [otvori](https://www.instagram.com/p/DhF5xTkAOTK/) |
+| 49.9× | @garyvee | reels | 4823 | 122 | 184147 | Welcome to Episode 2 of Slide & Reply, the show where you slide into my DMs and  | [otvori](https://www.instagram.com/reel/Dg-ggEXAuWl/) |
+| 45.8× | @garyvee | reels | 4368 | 133 | 246828 | Little avengers rapid q&a … lol … having a little fun 🤩 | [otvori](https://www.instagram.com/reel/DhCPJzpv9Ki/) |
+| 35.3× | @canva | reels | 19553 | 102 | 560496 | From collaboration to creation, see how Canva was used in the making of tsulange | [otvori](https://www.instagram.com/reel/DgxUeMOh0CT/) |
+| 20.4× | @neilpatel | reels | 486 | 185 | 25358 | SEO, AEO, GEO. Same goal, three different games. | [otvori](https://www.instagram.com/reel/DhArROLujxt/) |
+| 8.1× | @neilpatel | reels | 174 | 79 | 10894 | Buyers don't want a sales pitch. They want answers. 61% of B2B buyers would rath | [otvori](https://www.instagram.com/reel/Dg8KxppB1Fc/) |
+| 6.1× | @canva | reels | 2994 | 150 | 297898 | Meet Cora. A breakthrough that came after a challenging year. An explorer, build | [otvori](https://www.instagram.com/reel/DgtEAkATogi/) |
+| 5.6× | @canva | karusel | 3062 | 37 | – | This post was scheduled for July. Thanks to Pantone's color of the year, we’re b | [otvori](https://www.instagram.com/p/DgeMHkpCVNV/) |
+| 5.5× | @garyvee | reels | 542 | 10 | 35251 | The Best Marketing Strategy: Care | [otvori](https://www.instagram.com/reel/Dg_AE8WMdH_/) |
+| 5.3× | @hubspot | karusel | 991 | 34 | – | The most famous marketer we know was at our pop-up…and we have pictures to prove | [otvori](https://www.instagram.com/p/DgyOmGeliNH/) |
+| 5.2× | @garyvee | reels | 527 | 5 | 17986 | Please look at my face... | [otvori](https://www.instagram.com/reel/DhF6sLCyGWp/) |
