@@ -36,3 +36,5 @@
 ## Šta radi kod nas
 - (2026-11-27) **Unboxing reels** (ruke otvaraju poklon-kutiju, otkriva se komad, pa komad u upotrebi; hook "Šta je u kutiji?"): 25.11. 8 bodova (2 ♥, 2 💬), najbolji reels do sada, iznad prosjeka 5,7. Koristiti češće za reels.
 - Karuseli prstenja i emotivne teme (10–11 bodova).
+- (2026-12-19) **Karusel ženskih satova s cijenama** ("Vrijeme je za poklon", 14.12.): 41 bod (20 ♥, 7 💬), daleko najbolja objava do sada. Satovi s cijenama i pitanje "napišite broj" rade; koristiti češće (pred praznike posebno).
+- (2026-12-19) Reels "Upalite svjetla" (trend @swarovski, animacija iz koda): 4 boda, ispod prosjeka 5,7 (ali bolje od prosjeka reelsa 3,0). Ne ponavljati isti format.
