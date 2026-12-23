@@ -13,5 +13,10 @@
   "zvuk": "bez dodatnih efekata (samo muzika), -14 LUFS",
   "izvor": "Snimak korisnika 12.12. (materijali/2026-12-12/IMG_9134.MOV), već montiran; dodat naslov na početku i poziv na kraju.",
   "napomena": "19.3 s, -13.9 LUFS, max -2 dB, h264 yuv420p 30 fps.",
-  "status": "odobreno"
+  "status": "objavljeno",
+  "rezultat": {
+    "ig": "18112254887362767"
+  },
+  "objavljeno_u": "2026-12-23T19:56",
+  "provjereno": "2026-12-23T20:06"
 }
