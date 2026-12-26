@@ -1,5 +1,8 @@
 # Profil biznisa: Kozmetički salon Nataša
 
+> **ISKLJUČEN IZ PLANA od 26.12.2026. (odluka korisnika).** Ne praviti niti objavljivati nove objave
+> dok korisnik ne kaže da se biznis vraća u plan.
+
 ## Osnovno
 - Djelatnost: kozmetički salon (Beauty Salon), od 2010.
 - Vlasnica: Nataša Osmančević (@natasa.osmancevic), PMU stylist
