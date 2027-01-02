@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="bs"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700;8..60,900&family=Caveat:wght@700&display=block" rel="stylesheet">
+<style>
+html,body{margin:0}
+[data-slide]{position:relative;width:1080px;height:1350px;overflow:hidden;background:#efe9dc;color:#1c1a17;font-family:'Source Serif 4'}
+[data-slide]:after{content:"";position:absolute;inset:0;background:radial-gradient(1000px 800px at 50% 40%,#0000 60%,#8a7a5522)}
+.gl{position:absolute;left:60px;right:60px;top:50px;text-align:center;border-bottom:4px double #1c1a17;padding-bottom:14px}
+.gl h1{margin:0;font:400 104px/1 'UnifrakturMaguntia'}
+.gl div{display:flex;justify-content:space-between;font:700 20px 'Source Serif 4';letter-spacing:.12em;margin-top:10px;text-transform:uppercase}
+.rub{position:absolute;left:60px;right:60px;top:250px;text-align:center;font:900 58px 'Source Serif 4';letter-spacing:.08em;border-bottom:2px solid #1c1a17;padding-bottom:10px}
+.kol{position:absolute;left:60px;right:60px;top:350px;columns:2;column-gap:40px;column-rule:1px solid #1c1a1766}
+.og{break-inside:avoid;border:2px solid #1c1a17;padding:20px 22px;margin-bottom:26px;font:400 36px/1.3 'Source Serif 4'}
+.og b{font-weight:900;letter-spacing:.04em}
+.mi{background:#fff8e6}
+.krug{position:absolute;border:6px solid #c8241b;border-radius:50%;transform:rotate(-4deg)}
+.rk{position:absolute;font:700 56px Caveat;color:#c8241b;transform:rotate(-5deg)}
+</style></head><body>
+<section data-slide>
+ <div class="gl"><h1>Mali Oglasnik</h1><div><span>Petak, 8. januar 2027.</span><span>Rubrika: fotografija</span><span>@marketing.ma1</span></div></div>
+ <div class="rub">MALI OGLASI</div>
+ <div class="kol">
+  <div class="og"><b>PRODAJEM</b> mutnu sliku proizvoda, slikanu navečer pod lampom. Povoljno. Niko neće.</div>
+  <div class="og"><b>TRAŽIM</b> dnevno svjetlo. Javite se na prozor, najbolje prije podne.</div>
+  <div class="og"><b>MIJENJAM</b> šarenu pozadinu za bijeli zid ili običnu dasku.</div>
+  <div class="og"><b>POKLANJAM</b> sliku odozgo. Kupac gleda u visini očiju.</div>
+  <div class="og"><b>TRAŽI SE</b> proizvod u ruci, da kupac vidi koliki je.</div>
+ </div>
+ <div class="og mi" id="nas" style="position:absolute;left:100px;right:100px;top:1110px;text-align:center;font-size:36px;white-space:nowrap"><b>NUDIMO</b> slikanje proizvoda za lokalni biznis.<br>MA Marketing, Tuzla · ma-digitalmarketing.com</div>
+ <div class="krug" id="krug"></div>
+ <div class="rk" id="rk">ovaj je dobar ↓</div>
+</section>
+<script>
+const r=document.getElementById('nas').getBoundingClientRect();const k=document.getElementById('krug');
+k.style.left=(r.left-26)+'px';k.style.top=(r.top-24)+'px';k.style.width=(r.width+52)+'px';k.style.height=(r.height+48)+'px';
+const t=document.getElementById('rk');t.style.left=(r.left-40)+'px';t.style.top=(r.top-110)+'px';
+</script></body></html>
